@@ -15,6 +15,7 @@ import { Breadcrumb } from "@/components/breadcrumb"
 import { Minimap } from "@/components/minimap"
 import { SettingsPanel } from "@/components/settings-panel"
 import { useEditorStore, type FileNode } from "@/lib/store"
+import { QuickActions } from "@/components/quick-action"
 
 const SAMPLE_FILES: FileNode[] = [
   {
@@ -158,9 +159,19 @@ export default function HomePage() {
       <div className="flex flex-1 overflow-hidden">
         {/* Mode Settings : plein écran */}
         {activePanel === "settings" ? (
-          <div className="flex-1 flex">
-            <SettingsPanel />
-          </div>
+      <div className="flex-1 flex flex-col bg-background">
+    {/* Quick Actions Panel */}
+    <div className="flex-1 overflow-y-auto">
+      <QuickActions />
+    </div>
+    
+    {/* Bottom Message */}
+    <div className="border-t border-sidebar-border bg-sidebar-background p-4">
+      <div className="text-center text-muted-foreground">
+        <p className="text-sm">Use the sidebar to configure detailed settings</p>
+      </div>
+    </div>
+  </div>
         ) : (
           /* Mode Normal : éditeur avec sidebar */
           <>
