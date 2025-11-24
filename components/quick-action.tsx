@@ -119,7 +119,7 @@ export function QuickActions() {
   ]
 
   return (
-    <div className="p-6">
+    <div className="p-6 font-noto">
       <div className="flex items-center gap-3 mb-6">
         <Rocket className="w-5 h-5 text-primary" />
         <h3 className="text-lg font-semibold text-foreground">Quick Actions</h3>
@@ -132,7 +132,7 @@ export function QuickActions() {
             <button
               key={index}
               onClick={action.action}
-              className={`p-4 rounded-lg border transition-all duration-200 hover:scale-105 hover:shadow-md group ${
+              className={`p-4 rounded-lg border transition-all duration-200 hover:scale-102 hover:shadow-md group ${
                 action.variant === "primary" 
                   ? "bg-primary/10 border-primary/20 hover:bg-primary/15" 
                   : "bg-sidebar-accent/30 border-sidebar-border hover:bg-sidebar-accent/50"

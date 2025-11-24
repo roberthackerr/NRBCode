@@ -33,7 +33,7 @@ export function SearchPanel() {
   )
 
   return (
-    <div className="flex flex-col h-full bg-sidebar text-sidebar-foreground">
+    <div className="flex font-noto flex-col h-full bg-sidebar text-sidebar-foreground">
       <div className="p-4 border-b border-sidebar-border">
         <div className="flex items-center gap-2 mb-3 bg-input rounded-md px-3 py-2">
           <Search size={16} className="text-muted-foreground" />
