@@ -39,7 +39,7 @@ export function Terminal() {
   return (
     <div className="flex flex-col h-48 bg-background border-t border-border">
       <div className="flex items-center justify-between p-3 border-b border-border">
-        <span className="text-sm font-semibold">Terminal</span>
+        <span className="text-sm font-semibold font-noto">Terminal</span>
         <button onClick={clearTerminal} className="p-1 hover:bg-muted rounded" title="Clear Terminal">
           <Trash2 size={16} />
         </button>
@@ -63,7 +63,7 @@ export function Terminal() {
             }
           }}
           placeholder="Type a command..."
-          className="flex-1 bg-transparent text-xs outline-none"
+          className="flex-1 font-noto bg-transparent text-xs outline-none"
         />
       </div>
     </div>

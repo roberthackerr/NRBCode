@@ -41,7 +41,7 @@ export function Sidebar() {
         }`}
       >
         <div className="flex items-center justify-between px-4 py-3 border-b border-sidebar-border flex-shrink-0">
-          <h2 className="font-semibold text-sidebar-foreground text-sm uppercase tracking-wide">
+          <h2 className="font-semibold font-noto text-sidebar-foreground text-sm uppercase tracking-wide">
             {activePanel === "files" && "Explorer"}
             {activePanel === "search" && "Search"}
             {activePanel === "git" && "Source Control"}

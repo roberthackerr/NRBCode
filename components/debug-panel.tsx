@@ -18,7 +18,7 @@ export function DebugPanel() {
   }
 
   return (
-    <div className="flex flex-col h-full bg-sidebar text-sidebar-foreground">
+    <div className="flex font-noto flex-col h-full bg-sidebar text-sidebar-foreground">
       <div className="p-4 border-b border-sidebar-border">
         <div className="flex gap-2 mb-4">
           <button

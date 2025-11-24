@@ -142,10 +142,6 @@ export default function HomePage() {
   return (
     <div
       className="flex flex-col h-screen bg-background text-foreground overflow-hidden select-none"
-      style={{ 
-        fontSize: `${settings.fontSize}px`,
-        fontFamily: settings.fontFamily || 'monospace'
-      }}
     >
       {/* Menu Bar */}
       <MenuBar
@@ -201,7 +197,7 @@ export default function HomePage() {
                       onChange={(value) => updateFileContent(activeFile.id, value)}
                     />
                   ) : (
-                    <div className="flex items-center justify-center h-full text-muted-foreground">
+                    <div className="flex font-noto items-center justify-center h-full text-muted-foreground">
                       <div className="text-center">
                         <h2 className="text-xl font-semibold mb-2">No file open</h2>
                         <p className="text-sm">Select a file from the explorer or create a new one</p>

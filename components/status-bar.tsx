@@ -34,7 +34,7 @@ export function StatusBar() {
           </>
         )}
       </div>
-      <div className="flex items-center gap-2">
+      <div className="flex font-noto items-center gap-2">
         <span>UTF-8</span>
         <span>CRLF</span>
       </div>

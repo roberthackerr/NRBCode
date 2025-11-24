@@ -11,7 +11,7 @@ export function ExtensionsPanel() {
   const filteredExtensions = extensions.filter((ext) => (filter === "installed" ? ext.installed : true))
 
   return (
-    <div className="flex flex-col h-full bg-sidebar text-sidebar-foreground">
+    <div className="flex font-noto flex-col h-full bg-sidebar text-sidebar-foreground">
       <div className="p-4 border-b border-sidebar-border">
         <input
           type="text"
@@ -64,11 +64,11 @@ export function ExtensionsPanel() {
                 onClick={() => toggleExtension(ext.id)}
                 className={`p-2 rounded transition-colors ${
                   ext.installed
-                    ? "bg-red-500/20 text-red-500 hover:bg-red-500/30"
-                    : "bg-green-500/20 text-green-500 hover:bg-green-500/30"
+                    ? "text-xs bg-red-500 text-white hover:bg-red-600"
+                    : "text-xs bg-blue-500 text-white hover:bg-blue-600"
                 }`}
               >
-                {ext.installed ? <Trash2 size={16} /> : <Download size={16} />}
+                {ext.installed ? <p>Uninstall</p> : <p>Install</p>}
               </button>
             </div>
           </div>
